@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Hazard map_East pit</title>
+  <style>
+
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .container { 
+      position: relative; 
+      display: inline-block; 
+    }
+    .hotspot {
+      position: absolute;
+      width: 60px; height: 20px;
+      background: transparent;
+      cursor: pointer;  
+    }
+    .popup {
+      position: absolute;
+      background: #fff;
+      border: 3px solid red;     /* Улаан хүрээ */
+      padding: 10px;
+      width: 1500px;       
+      box-shadow: 2px 2px 5px #aaa;
+      z-index: 10;
+      opacity: 0;                
+      pointer-events: none;      
+      transform: translateY(30px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .popup.show {
+      opacity: 1;
+      pointer-events: auto;      
+      transform: translateY(0); 
+    }
+    .popup h3 {
+      font-size: 20px;           
+      background: orange;        
+      padding: 5px;
+      margin: -10px -10px 10px -10px; 
+      color: #000;
+    }
+    .popup img { width: 100%; margin-top: 5px; }
+    .close {
+      color: black;
+      cursor: pointer;
+      float: right;
+      font-size: 48px;           
+      font-weight: bold;
+      }
+  </style>
+  <script>
+    function openPopup(id) {
+      document.getElementById(id).classList.add('show');
+    }
+    function closePopup(id) {
+      document.getElementById(id).classList.remove('show');
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <!-- Суурь зураг -->
+    <img src="PLAN.JPG" width="1500">
+
+    <!— GT Hazard-10 -->
+    <div class="hotspot" style="left:360px; top:960px;" onclick="openPopup('GT Hazard-10')"></div>
+    <div id="GT Hazard-10" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('GT Hazard-10')">[x]</span>
+      <h3>GT Hazard-10</h3>
+      <p>
+       Уурхайн налуу зам-2, 1570-н түвшингийн 10м доголын ирмэг дагуу цуурч,  өгөршсөн материал дээр гулсалт үүссэн. Гулсалт үүссэн доголын өндөр 10м, гулсалтын урт нь 8м орчим.  Цууралттай хэсгийн доод тээврийн замын хамгаалалтын хөмсгийг өндөрлөх. Шинээр ирмэг дагуу хагарал, цууралт үүсэх, гулсалт нуралт ажиглагдах буюу тогтворгүй нөхцөл байдал үүсэх тохиолдолд геотехникийн инженерт яаралтай мэдэгдэж шалгуулах шаардлагатай.
+      </p>
+      <img src="GT Hazard-10.JPG" alt="GT Hazard-10 зураг">
+    </div>
+<!— GT Hazard-12 -->
+    <div class="hotspot" style="left:450px; top:836px;" onclick="openPopup('GT Hazard-12')"></div>
+    <div id="GT Hazard-12" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('GT Hazard-12')">[x]</span>
+      <h3>GT Hazard-12</h3>
+      <p>
+       Уурхайн налуу зам-2, 1550-н түвшингийн 10м доголын ирмэг дагуу 30 м орчим цууралт үүсэж,  F500 давхраасны нүүрсний үе дээр гулсалт үүссэн. Эрсдэл бүхий талбайн үзлэгийг "TARP"-ын дагуу тогтмол хийх, тухайн эрсдэлтэй бүсэд ойр ажиллах тохиолдолд JHA эсвэл Эрсдэлийн үнэлгээ хийж ажиллах. Шинээр ирмэг дагуу хагарал, цууралт үүсэх, гулсалт нуралт ажиглагдах буюу тогтворгүй нөхцөл байдал үүсэх тохиолдолд геотехникийн инженерт яаралтай мэдэгдэж шалгуулах шаардлагатай.
+      </p>
+      <img src="GT Hazard-12.JPG" alt="GT Hazard-12 зураг">
+    </div>
+<!— GT Hazard-14 -->
+    <div class="hotspot" style="left:330px; top:905px;" onclick="openPopup('GT Hazard-14')"></div>
+    <div id="GT Hazard-14" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('GT Hazard-14')">[x]</span>
+      <h3>GT Hazard-14</h3>
+      <p>
+       Hалуу зам-1 1560 түвшингийн доголын ирмэгээс 5-10м зайд дугуй хэлбэрийн 25-50м урттай параллель цууралтууд  үүсэж суулт өгсөн. Тус хэсэгт кракметр багаж байрлуулан тогтмол хэмжилт хийж байгаа ба эрсдэлтэй бүсийн талбайн үзлэгийг TARP-н дагуу тогтмол үзлэг хийх, тухайн эрсдэлтэй бүсэд ойр ажиллах тохиолдолд JHA эсвэл Эрсдэлийн үнэлгээ хийж ажиллах.
+      </p>
+      <img src="GT Hazard-14.JPG" alt="GT Hazard-14 зураг">
+    </div>
+
+    <!-- GT Hazard-6 -->
+    <div class="hotspot" style="left:740.1px; top:710.4px;" onclick="openPopup('GT Hazard-6')"></div>
+    <div id="GT Hazard-6" class="popup" style="left:0; top:30px;">
+      <span class="close" onclick="closePopup('GT Hazard-6')">[x]</span>
+      <h3>GT Hazard-6</h3>
+      <p>
+     Уурхайн урд хэсгийн хажуу налуугийн суналын дагуух геологийн хагарлын бүсийн нөлөөтэй босоо үеллийн хавтгай дайрч буй хажуу налуугийн аюулгүйн тавцан дээр 160м орчим урттай цууралт үүссэн. Тус хэсэгт кракметр багаж байрлуулан тогтмол хэмжилт хийж байгаа ба уурхайн мастер болон геотехникийн инженер эрсдэлтэй бүсийн талбайн үзлэгийг TARP-н дагуу тогтмол үзлэг хийж ажиллана. Тухайн эрсдэлтэй бүсийн доор ажиллахдаа JHA хийж ажиллах шаардлагатай.
+
+      </p>
+      <img src="GT Hazard-6.JPG" alt="GT Hazard-6 зураг">
+    </div>
+ </div>
+    </div>
+  </div>
+</body>
+</html>
